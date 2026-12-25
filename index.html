@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEY RANTA GLOBAL | Import • Export • Trade Globally</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                        },
+                        ocean: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .toast-enter { animation: slideIn 0.3s ease-out forwards; }
+        @keyframes slideIn {
+            from { transform: translateY(100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes slowZoom {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.06); }
+            100% { transform: scale(1); }
+        }
+        .animate-slow-zoom {
+            animation: slowZoom 22s ease-in-out infinite;
+        }
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        .animate-float {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+        /* Reveal animation starts visible as a safe fallback, enhances with JS */
+        .reveal {
+            opacity: 1;
+            transform: translateY(0);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .reveal.animate-ready {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        @keyframes movePlane {
+            0% { transform: translateX(-10%) translateY(0px); opacity: 0; }
+            15% { opacity: 1; }
+            85% { opacity: 1; }
+            100% { transform: translateX(110vw) translateY(-18px); opacity: 0; }
+        }
+        @keyframes moveShip {
+            0% { transform: translateX(105vw); opacity: 0; }
+            15% { opacity: 0.9; }
+            85% { opacity: 0.9; }
+            100% { transform: translateX(-15%); opacity: 0; }
+        }
+        .animate-plane {
+            animation: movePlane 14s linear infinite;
+        }
+        .animate-ship {
+            animation: moveShip 22s linear infinite;
+        }
+        @keyframes heroPanZoom {
+            0% { transform: scale(1) translate3d(0, 0, 0); }
+            50% { transform: scale(1.08) translate3d(-1.5%, -1%, 0); }
+            100% { transform: scale(1) translate3d(0, 0, 0); }
+        }
+        .animate-hero-bg {
+            animation: heroPanZoom 18s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased overflow-x-hidden">
+
+    <!-- Top Contact Bar -->
+    <div class="bg-slate-900 text-slate-300 text-[11px] sm:text-xs py-2 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-3 sm:gap-5">
+                <a href="mailto:info@veyrantaglobal.com" class="inline-flex items-center gap-1.5 hover:text-emerald-400 transition">
+                    <i data-lucide="mail" class="w-3.5 h-3.5 text-emerald-400"></i>
+                    <span class="truncate">info@veyrantaglobal.com</span>
+                </a>
+                <a href="tel:+919876543210" class="hidden sm:inline-flex items-center gap-1.5 hover:text-emerald-400 transition">
+                    <i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-400"></i>
+                    <span>+91 98765 43210</span>
+                </a>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-emerald-300 font-medium">
+                <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+                Best Service • Global Import &amp; Export
+            </span>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2 sm:gap-4">
+            <a href="#" class="flex items-center gap-2 shrink-0">
+                <img
+                    src="image_0c657c.jpg"
+                    alt="VEY RANTA GLOBAL Logo"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                    class="h-10 sm:h-12 w-auto object-contain rounded-lg"
+                >
+                <div class="hidden w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-brand-600 text-white items-center justify-center shadow-sm font-extrabold text-xs sm:text-sm">
+                    VR
+                </div>
+                <div>
+                    <p class="font-extrabold text-slate-900 leading-none text-sm sm:text-lg tracking-tight">VEY RANTA</p>
+                    <p class="text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.2em] text-amber-600">GLOBAL</p>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-brand-600 transition">About</a>
+                <a href="#services" class="hover:text-brand-600 transition">Services</a>
+                <a href="#markets" class="hover:text-brand-600 transition">Markets</a>
+                <a href="#catalog" class="hover:text-brand-600 transition">Products</a>
+                <a href="#compare" class="hover:text-brand-600 transition inline-flex items-center gap-1">
+                    Compare
+                    <span id="compare-count-badge" class="hidden bg-brand-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full">0</span>
+                </a>
+                <a href="#contact" class="hover:text-brand-600 transition">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-1.5 sm:gap-3">
+                <!-- Currency Toggle -->
+                <button id="currency-toggle" onclick="toggleCurrency()" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] sm:text-xs font-bold transition border border-slate-200">
+                    <span id="currency-label">INR (₹)</span>
+                    <i data-lucide="refresh-cw" class="w-3 h-3"></i>
+                </button>
+
+                <!-- Admin Portal Button -->
+                <button onclick="openAdminPortal()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-ocean-900 hover:bg-ocean-800 text-white text-xs font-semibold transition shadow-sm">
+                    <i data-lucide="shield" class="w-3.5 h-3.5 text-brand-500"></i>
+                    <span>Admin</span>
+                </button>
+
+                <!-- Auth Button Area -->
+                <div id="auth-area">
+                    <button onclick="openAuthModal('login')" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-[11px] sm:text-sm font-semibold shadow-sm transition">
+                        <i data-lucide="user" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>
+                        <span class="hidden sm:inline">Log In / Sign Up</span>
+                        <span class="sm:hidden">Login</span>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="md:hidden p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+                    <i data-lucide="menu" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-2 shadow-lg">
+            <a href="#about" onclick="toggleMobileMenu()" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-600">About</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-600">Services</a>
+            <a href="#markets" onclick="toggleMobileMenu()" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-600">Markets</a>
+            <a href="#catalog" onclick="toggleMobileMenu()" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-600">Products</a>
+            <a href="#compare" onclick="toggleMobileMenu()" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-600">Compare Prices</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block py-2 text-sm font-medium text-slate-700 hover:text-brand-600">Get a Quote / Contact</a>
+            <button onclick="toggleMobileMenu(); openAdminPortal();" class="w-full mt-2 inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-ocean-900 text-white text-xs font-semibold">
+                <i data-lucide="shield" class="w-3.5 h-3.5 text-brand-500"></i>
+                <span>Open Admin Portal</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[calc(100vh-6rem)] flex items-center bg-slate-900 text-white overflow-hidden">
+        <img
+            src="image_027130.jpg"
+            alt="VEY RANTA GLOBAL Air, Sea and Road Logistics"
+            onerror="this.src='https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80'"
+            class="absolute inset-0 w-full h-full object-cover opacity-100 animate-hero-bg"
+        >
+        <div class="absolute inset-0 bg-black/20"></div>
+
+        <!-- Animated Export / Import Logistics Routes -->
+        <div class="pointer-events-none absolute inset-0 overflow-hidden z-0">
+            <div class="absolute top-12 left-0 animate-plane flex items-center gap-2 text-emerald-300/60">
+                <span class="w-16 h-px bg-gradient-to-r from-transparent to-emerald-400"></span>
+                <i data-lucide="plane" class="w-7 h-7 rotate-12"></i>
+            </div>
+            <div class="absolute bottom-6 left-0 animate-ship flex items-center gap-2 text-amber-300/50">
+                <i data-lucide="ship" class="w-8 h-8"></i>
+                <span class="w-20 h-px bg-gradient-to-l from-transparent to-amber-300/60"></span>
+            </div>
+        </div>
+
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
+            <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+                <!-- Hero Company Info & Messaging -->
+                <div class="space-y-4 sm:space-y-5 text-center lg:text-left">
+                    <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Trusted Global Import &amp; Export Partner
+                    </span>
+                    <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+                        We Give the <span class="text-emerald-400">Best Service</span> in Global Trade
+                    </h1>
+                    <p class="text-slate-200 text-sm sm:text-base leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        Welcome to <strong>VEY RANTA GLOBAL</strong>. We specialize in seamless air, sea, and land exports &amp; imports of premium <strong>Rice, Wheat, and Fresh Vegetables</strong>. Look at our live market prices, <strong>get a quote for your required product</strong>, and <strong>our team will reach you very soon</strong>.
+                    </p>
+                    <div class="flex flex-col sm:flex-row flex-wrap gap-3 pt-2 justify-center lg:justify-start">
+                        <a href="#catalog" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-lg shadow-brand-600/20 transition">
+                            Explore Products <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm transition">
+                            Get a Quote — Fast Response
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Animated Front Showcase Card -->
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-white/20 bg-slate-900/40 animate-float">
+                    <div class="relative h-60 sm:h-72 overflow-hidden">
+                        <img
+                            src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80"
+                            alt="Global Shipping Container, Cargo Ship and Airplane"
+                            onerror="this.src='https://placehold.co/900x600/0f172a/10b981?text=VEY+RANTA+GLOBAL'"
+                            class="w-full h-full object-cover animate-slow-zoom"
+                        >
+                        <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-emerald-600/90 text-white text-[11px] font-bold shadow-md flex items-center gap-1.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+                            Air • Sea • Road Freight
+                        </div>
+                        <div class="absolute bottom-3 left-3 right-3 bg-slate-900/85 backdrop-blur-md border border-slate-700/80 rounded-2xl p-3 sm:p-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <div>
+                                    <p class="font-bold text-white text-xs sm:text-sm">Need Bulk Rice, Wheat or Vegetables?</p>
+                                    <p class="text-[11px] text-emerald-300 mt-0.5">Get a quote today — our team will reach you very soon!</p>
+                                </div>
+                                <a href="#contact" class="shrink-0 px-3 py-1.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-[11px] font-bold transition">
+                                    Quote
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us & Stats Section -->
+    <section id="about" class="bg-white border-b border-slate-200 py-16 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-5">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-600">About VEY RANTA GLOBAL</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+                        Pioneering Global Trade Excellence
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Welcome to <strong>VEY RANTA GLOBAL</strong>, your trusted partner in global trade. We facilitate seamless cross-border transactions and empower businesses to thrive in the international marketplace with transparent pricing on agricultural commodities.
+                    </p>
+                    <div class="pt-1">
+                        <a href="#services" class="inline-flex items-center gap-2 text-brand-600 font-semibold text-sm hover:text-brand-700 transition-transform hover:translate-x-1">
+                            Work With Us <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 pt-2">
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center hover:shadow-md transition-all hover:-translate-y-0.5">
+                            <p class="text-2xl sm:text-3xl font-extrabold text-brand-600">30+</p>
+                            <p class="text-xs font-medium text-slate-600 mt-1">Countries Connected</p>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center hover:shadow-md transition-all hover:-translate-y-0.5">
+                            <p class="text-2xl sm:text-3xl font-extrabold text-brand-600">850+</p>
+                            <p class="text-xs font-medium text-slate-600 mt-1">On-Time Deliveries</p>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center hover:shadow-md transition-all hover:-translate-y-0.5">
+                            <p class="text-2xl sm:text-3xl font-extrabold text-brand-600">512+</p>
+                            <p class="text-xs font-medium text-slate-600 mt-1">Consignments Finished</p>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center hover:shadow-md transition-all hover:-translate-y-0.5">
+                            <p class="text-2xl sm:text-3xl font-extrabold text-brand-600">1520+</p>
+                            <p class="text-xs font-medium text-slate-600 mt-1">Global Partners</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Showcase Photo -->
+                <div class="relative rounded-3xl overflow-hidden shadow-xl border border-slate-200 group">
+                    <img
+                        src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80"
+                        alt="International Container Shipping"
+                        onerror="this.src='https://placehold.co/900x600/0f172a/10b981?text=VEY+RANTA+GLOBAL+Logistics'"
+                        class="w-full h-72 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-700"
+                    >
+                    <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm rounded-2xl p-4 shadow-lg flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-brand-600 text-white flex items-center justify-center shrink-0">
+                            <i data-lucide="shield-check" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-slate-900">Verified Global Supply Chain</p>
+                            <p class="text-xs text-slate-500">Quality-checked Rice, Wheat &amp; Fresh Vegetables</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comprehensive Services Section -->
+    <section id="services" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Our Services</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Comprehensive Trade Services</h2>
+            <p class="text-slate-600 mt-2 text-sm sm:text-base">End-to-end logistics, compliance, and global sourcing tailored for your business.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all overflow-hidden group">
+                <div class="h-44 overflow-hidden">
+                    <img
+                        src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=700&q=80"
+                        alt="Import Services Warehouse"
+                        onerror="this.src='https://placehold.co/700x400/eff6ff/2563eb?text=Import+Services'"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    >
+                </div>
+                <div class="p-6">
+                    <div class="w-10 h-10 rounded-xl bg-white text-blue-600 flex items-center justify-center mb-3 -mt-11 relative shadow-md border border-slate-100">
+                        <i data-lucide="ship" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900">Import Services</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">Efficient customs clearance, streamlined freight forwarding, and comprehensive documentation support for hassle-free imports.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all overflow-hidden group">
+                <div class="h-44 overflow-hidden">
+                    <img
+                        src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=700&q=80"
+                        alt="Export Services Cargo Ship"
+                        onerror="this.src='https://placehold.co/700x400/ecfdf5/059669?text=Export+Services'"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    >
+                </div>
+                <div class="p-6">
+                    <div class="w-10 h-10 rounded-xl bg-white text-brand-600 flex items-center justify-center mb-3 -mt-11 relative shadow-md border border-slate-100">
+                        <i data-lucide="plane-takeoff" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900">Export Services</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">Tailored global logistics, cargo consolidation, export compliance management, and reliable shipment handling for successful exports.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all overflow-hidden group">
+                <div class="h-44 overflow-hidden">
+                    <img
+                        src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=80"
+                        alt="Global Sourcing Fresh Produce"
+                        onerror="this.src='https://placehold.co/700x400/fffbeb/d97706?text=Global+Sourcing'"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    >
+                </div>
+                <div class="p-6">
+                    <div class="w-10 h-10 rounded-xl bg-white text-amber-600 flex items-center justify-center mb-3 -mt-11 relative shadow-md border border-slate-100">
+                        <i data-lucide="search-check" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900">Global Sourcing</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">Expert global sourcing encompassing supplier identification, quality assurance, and strategic procurement for supply chain efficiency.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Markets Overview Section -->
+    <section id="markets" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Global Reach</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Active Export &amp; Import Markets</h2>
+            <p class="text-slate-600 mt-2 text-sm sm:text-base">Strong trade routes connecting India to high-demand international hubs.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-2xl">🇦🇪</span>
+                    <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">High Demand</span>
+                </div>
+                <h3 class="font-bold text-slate-900">Middle East (UAE, Saudi)</h3>
+                <p class="text-xs text-slate-500 mt-1">Top Imports: Basmati Rice, Onions, Green Chilies</p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-2xl">🇪🇺</span>
+                    <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-700">Growing</span>
+                </div>
+                <h3 class="font-bold text-slate-900">Europe (UK, Germany)</h3>
+                <p class="text-xs text-slate-500 mt-1">Top Imports: Organic Rice, Durum Wheat, Ginger</p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-2xl">🇸🇬</span>
+                    <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">High Demand</span>
+                </div>
+                <h3 class="font-bold text-slate-900">SE Asia (Singapore, Malaysia)</h3>
+                <p class="text-xs text-slate-500 mt-1">Top Imports: Sona Masoori, Ponni Rice, Potatoes</p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-2xl">🇺🇸</span>
+                    <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-700">Premium Hub</span>
+                </div>
+                <h3 class="font-bold text-slate-900">North America (USA, Canada)</h3>
+                <p class="text-xs text-slate-500 mt-1">Top Imports: Aged Basmati, Whole Wheat, Okra</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section id="catalog" class="bg-white border-y border-slate-200 py-14 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Product Catalog</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Rice, Wheat &amp; Fresh Vegetables</h2>
+                    <p class="text-slate-600 mt-1 text-sm">All varieties priced transparently. Click <strong>Compare</strong> on any product to compare against other markets.</p>
+                </div>
+                <!-- Search Input -->
+                <div class="relative w-full md:w-72">
+                    <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                    <input
+                        type="text"
+                        id="search-input"
+                        oninput="renderProducts()"
+                        placeholder="Search rice, wheat, vegetables..."
+                        class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"
+                    >
+                </div>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-4 mb-4">
+                <button onclick="setCategory('All')" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-brand-600 text-white shadow-sm transition shrink-0" data-cat="All">All Products</button>
+                <button onclick="setCategory('Rice')" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition shrink-0" data-cat="Rice">🌾 Rice (All Varieties)</button>
+                <button onclick="setCategory('Wheat')" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition shrink-0" data-cat="Wheat">🌿 Wheat</button>
+                <button onclick="setCategory('Vegetables')" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition shrink-0" data-cat="Vegetables">🥬 Fresh Vegetables</button>
+                <button onclick="setCategory('Spices')" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition shrink-0" data-cat="Spices">🌶️ Turmeric, Chilli &amp; Spices</button>
+                <button onclick="setCategory('Cashew Nuts')" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition shrink-0" data-cat="Cashew Nuts">🥜 Cashew Nuts</button>
+                <button onclick="setCategory('Coffee & Tea')" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition shrink-0" data-cat="Coffee & Tea">☕ Coffee &amp; Tea</button>
+                <button onclick="setCategory('Fruits')" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition shrink-0" data-cat="Fruits">🍌 Fresh Fruits</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="product-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Price Comparison Section -->
+    <section id="compare" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 reveal">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Market Comparison</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Compare VEY RANTA GLOBAL vs Other Markets</h2>
+                <p class="text-slate-600 mt-1 text-sm">See how our export pricing saves you money compared to competitor and global averages.</p>
+            </div>
+            <button onclick="clearCompare()" class="inline-flex items-center gap-1.5 text-xs font-semibold text-rose-600 hover:text-rose-700 px-3 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 transition self-start sm:self-auto">
+                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i> Clear Comparison
+            </button>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="bg-slate-50 border-b border-slate-200 text-slate-600 text-xs uppercase tracking-wider">
+                            <th class="py-3.5 px-4 font-bold">Product</th>
+                            <th class="py-3.5 px-4 font-bold">Category</th>
+                            <th class="py-3.5 px-4 font-bold text-brand-700">VRG Price (/kg)</th>
+                            <th class="py-3.5 px-4 font-bold">Other Exporter</th>
+                            <th class="py-3.5 px-4 font-bold">Global Average</th>
+                            <th class="py-3.5 px-4 font-bold">Your Savings</th>
+                            <th class="py-3.5 px-4 font-bold text-right">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="compare-tbody" class="divide-y divide-slate-100">
+                        <!-- Populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+            <div id="compare-empty" class="hidden py-12 px-4 text-center text-slate-500 text-sm">
+                No products selected for comparison yet. Click <strong>"Compare"</strong> on any product above to add it here.
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us & Testimonials -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 reveal">
+        <div class="grid lg:grid-cols-2 gap-10">
+            <div class="space-y-5">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Why Choose VEY RANTA GLOBAL</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Built for Reliability &amp; Transparency</h2>
+                <div class="space-y-4">
+                    <div class="flex gap-4 p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0">
+                            <i data-lucide="award" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">Strict Quality Assurance</h4>
+                            <p class="text-xs text-slate-600 mt-1">Every shipment is lab-tested and complies with international import regulations.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                            <i data-lucide="clock" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">On-Time Global Delivery</h4>
+                            <p class="text-xs text-slate-600 mt-1">Dedicated freight forwarding partners guarantee timely port-to-port delivery.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
+                            <i data-lucide="badge-percent" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">Best-in-Market Pricing</h4>
+                            <p class="text-xs text-slate-600 mt-1">Direct farm-to-port sourcing eliminates middlemen so you get unbeatable rates.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-5">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Client Testimonials</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Trusted by Global Buyers</h2>
+                <div class="space-y-4">
+                    <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                        <p class="text-sm text-slate-600 italic">"VEY RANTA GLOBAL simplified our customs clearance and consistently delivered top-grade Basmati rice on schedule."</p>
+                        <div class="mt-3 flex items-center justify-between">
+                            <div>
+                                <p class="font-bold text-slate-900 text-sm">Tania Al-Mansoor</p>
+                                <p class="text-xs text-slate-500">Managing Director, Dubai</p>
+                            </div>
+                            <span class="text-amber-400 text-sm">★★★★★</span>
+                        </div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                        <p class="text-sm text-slate-600 italic">"Their live price comparison and transparent sourcing helped us cut our grain and vegetable procurement costs by over 9%."</p>
+                        <div class="mt-3 flex items-center justify-between">
+                            <div>
+                                <p class="font-bold text-slate-900 text-sm">Eric Harrison</p>
+                                <p class="text-xs text-slate-500">Procurement Head, London</p>
+                            </div>
+                            <span class="text-amber-400 text-sm">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-white border-t border-slate-200 py-14 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-10 items-start">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Get In Touch</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Ready to Work Together?</h2>
+                    <p class="text-slate-600 mt-2 text-sm sm:text-base">Let's start importing and exporting! Send us your requirements for a custom quote.</p>
+                    <div class="mt-6 space-y-4 text-sm text-slate-600">
+                        <div class="flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center"><i data-lucide="mail" class="w-4 h-4"></i></div>
+                            <span>info@veyrantaglobal.com</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center"><i data-lucide="phone" class="w-4 h-4"></i></div>
+                            <span>+91 98765 43210</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center"><i data-lucide="map-pin" class="w-4 h-4"></i></div>
+                            <span>Andhra Pradesh, India</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form onsubmit="handleContactSubmit(event)" class="bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
+                        <input id="contact-name" type="text" required placeholder="Your name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Email Address *</label>
+                        <input id="contact-email" type="email" required placeholder="you@company.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Comment or Inquiry *</label>
+                        <textarea id="contact-message" rows="3" required placeholder="Tell us which Rice, Wheat, or Vegetables you need..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-sm transition">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-ocean-900 text-slate-400 py-8 text-xs border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 <strong class="text-white">VEY RANTA GLOBAL</strong> — Import • Export • Trade Globally. All rights reserved.</p>
+            <div class="flex gap-5">
+                <a href="#about" class="hover:text-white transition">About</a>
+                <a href="#services" class="hover:text-white transition">Services</a>
+                <a href="#catalog" class="hover:text-white transition">Products</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modal (Single-Page Unified Login & Gmail Sign Up) -->
+    <div id="auth-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl shadow-2xl border border-slate-200 w-full max-w-md overflow-hidden">
+            <div class="flex items-center justify-between px-6 py-4 border-b border-slate-100">
+                <h3 id="auth-modal-title" class="text-lg font-bold text-slate-900">Log In to VEY RANTA GLOBAL</h3>
+                <button onclick="closeAuthModal()" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-500">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <form id="auth-form" onsubmit="handleAuthSubmit(event)" class="p-6 space-y-4">
+                <div>
+                    <label id="auth-email-label" class="block text-xs font-semibold text-slate-700 mb-1">Email Address</label>
+                    <input id="auth-email" type="email" required placeholder="name@gmail.com or admin email" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Password</label>
+                    <input id="auth-password" type="password" required minlength="6" placeholder="Enter your password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
+                </div>
+                <p id="auth-error" class="hidden text-xs text-rose-600 font-medium"></p>
+                <button id="auth-submit-btn" type="submit" class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-sm transition">
+                    Log In
+                </button>
+                <div class="pt-3 border-t border-slate-100 text-center">
+                    <p id="auth-toggle-text" class="text-xs text-slate-500">
+                        New to VEY RANTA GLOBAL?
+                        <button type="button" onclick="toggleAuthMode()" class="text-sky-500 hover:text-sky-600 font-bold underline underline-offset-2 ml-1">
+                            Sign Up with Gmail
+                        </button>
+                    </p>
+                    <p class="mt-2 text-[11px] text-slate-400">
+                        Admin access? Log in above with admin credentials.
+                    </p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard Modal -->
+    <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl shadow-2xl border border-slate-200 w-full max-w-4xl max-h-[85vh] flex flex-col overflow-hidden">
+            <div class="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-ocean-900 text-white">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-brand-600 flex items-center justify-center">
+                        <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-base font-bold leading-tight">Admin Portal — Inquiries</h3>
+                        <p class="text-[11px] text-slate-300">All contact form submissions appear here</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span id="admin-inquiry-count" class="px-2.5 py-1 rounded-full bg-brand-500/20 text-brand-100 text-xs font-bold">0 Inquiries</span>
+                    <button onclick="clearAllInquiries()" class="px-3 py-1.5 rounded-lg bg-rose-500/20 hover:bg-rose-500/30 text-rose-200 text-xs font-semibold transition">Clear All</button>
+                    <button onclick="closeAdminModal()" class="p-1.5 rounded-lg hover:bg-white/10 text-slate-300">
+                        <i data-lucide="x" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="p-6 overflow-y-auto flex-1">
+                <div class="overflow-x-auto border border-slate-200 rounded-2xl">
+                    <table class="w-full text-left border-collapse text-sm">
+                        <thead>
+                            <tr class="bg-slate-50 border-b border-slate-200 text-slate-600 text-xs uppercase tracking-wider">
+                                <th class="py-3 px-4 font-bold">Date / Time</th>
+                                <th class="py-3 px-4 font-bold">Name</th>
+                                <th class="py-3 px-4 font-bold">Email</th>
+                                <th class="py-3 px-4 font-bold">Message</th>
+                                <th class="py-3 px-4 font-bold text-right">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-inquiries-tbody" class="divide-y divide-slate-100"></tbody>
+                    </table>
+                </div>
+                <div id="admin-inquiries-empty" class="py-12 text-center text-slate-500 text-sm">
+                    No inquiries submitted yet. Fill out the <strong>Get In Touch</strong> form to see entries appear here.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2"></div>
+
+    <script>
+        // --- 1. Product Data (Rice, Wheat & Vegetables) ---
+        const products = [
+            // Rice Varieties
+            { id: 1, name: "1121 Basmati Rice", category: "Rice", grade: "Extra Long Grain • Export", priceINR: 92, otherINR: 99, globalINR: 104, img: "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80" },
+            { id: 2, name: "Sona Masoori Rice", category: "Rice", grade: "Medium Grain • Premium", priceINR: 54, otherINR: 60, globalINR: 63, img: "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=600&q=80" },
+            { id: 3, name: "Jasmine Rice", category: "Rice", grade: "Aromatic • Grade A", priceINR: 78, otherINR: 84, globalINR: 88, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuOFi2FVOfv8RbrIenhP-s9czt7GRAGHiukLOiW5WP8w&s=10" },
+            { id: 4, name: "Ponni Boiled Rice", category: "Rice", grade: "South Indian • Export", priceINR: 49, otherINR: 54, globalINR: 57, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLFF5icLex8DBuArgewRz9ONAoEi5i7TRvyonStK1i4g&s" },
+            { id: 5, name: "Organic Brown Rice", category: "Rice", grade: "Unpolished • Certified", priceINR: 65, otherINR: 75, globalINR: 80, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTar54Fl7ys-D1-UoPaqiKkBetZDNW1wfj3BtIgyd6kwg&s=10" },
+            // Wheat Varieties
+            { id: 6, name: "Durum Wheat (Sharbati)", category: "Wheat", grade: "High Protein • Milling", priceINR: 34, otherINR: 38, globalINR: 41, img: "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=600&q=80" },
+            { id: 7, name: "Whole Grain Wheat", category: "Wheat", grade: "Cleaned • Bulk Export", priceINR: 29, otherINR: 33, globalINR: 35, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLmDyyPEgFllBBljfamn17qmAIFYuYFs5OOFb0edRHg&s=10" },
+            { id: 8, name: "Milling Wheat (Lokwan)", category: "Wheat", grade: "Grade A • Flour Ready", priceINR: 31, otherINR: 35, globalINR: 38, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWxjWc7iUuguSr0PdOw9Qm6K0XY_njSME44ptJTsRu5g&s=10" },
+            // Fresh Vegetables
+            { id: 9, name: "Fresh Red Onions", category: "Vegetables", grade: "55mm+ • Nasik Export", priceINR: 28, otherINR: 32, globalINR: 35, img: "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=600&q=80" },
+            { id: 10, name: "Fresh Tomatoes", category: "Vegetables", grade: "Firm • Reefer Cargo", priceINR: 24, otherINR: 28, globalINR: 31, img: "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=600&q=80" },
+            { id: 11, name: "Potatoes (Jyoti)", category: "Vegetables", grade: "Export Grade • Sorted", priceINR: 22, otherINR: 26, globalINR: 29, img: "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=600&q=80" },
+            { id: 12, name: "Green Chilies (G4)", category: "Vegetables", grade: "Air Freight Fresh", priceINR: 58, otherINR: 65, globalINR: 70, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnQqFoMXJPE8kRA9teiWcR8hOcwArVJuoBHl0GY2pBZw&s=10" },
+            // Turmeric, Chilli & Spices
+            { id: 13, name: "Turmeric", category: "Spices", grade: "Turmeric Powder & Whole Root • Export", priceINR: 185, otherINR: 205, globalINR: 220, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkbdlRVR1x_rm7SP-MPcXFLHuHiR_v5RjkMg04R_suHA&s=10" },
+            { id: 14, name: "Guntur Red Chilli", category: "Spices", grade: "Whole Dry • Teja Grade", priceINR: 210, otherINR: 235, globalINR: 255, img: "https://images.unsplash.com/photo-1588252303782-cb80119abd6d?auto=format&fit=crop&w=600&q=80" },
+            { id: 15, name: "Assorted Indian Spices", category: "Spices", grade: "Cumin, Coriander & Cardamom", priceINR: 340, otherINR: 375, globalINR: 398, img: "https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=600&q=80" },
+            { id: 21, name: "Jeera (Cumin Seeds)", category: "Spices", grade: "99.5% Machine Cleaned • Export", priceINR: 295, otherINR: 325, globalINR: 350, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSlO_AXBj_LQcPRdHBRwgZvzhiN8Bto5kExKucIUu52Q&s=10" },
+            // Cashew Nuts (Two Grades)
+            { id: 16, name: "W320 Cashew Nuts", category: "Cashew Nuts", grade: "Grade W320 • Whole White Export", priceINR: 720, otherINR: 780, globalINR: 830, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0RFDpubvhHesIgV42chYCMu-BYbxUsOQ_EE73iX1PYQ&s=10" },
+            { id: 17, name: "W240 Cashew Nuts", category: "Cashew Nuts", grade: "Grade W240 • Jumbo Whole Premium", priceINR: 810, otherINR: 875, globalINR: 920, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6W_3OPd51x1f8zjDSXvXaN8jL8nMNmFIv4b9p9y5KOQ&s=10" },
+            // Coffee & Tea
+            { id: 18, name: "Arabica Coffee Beans", category: "Coffee & Tea", grade: "Medium Roast • Single Origin", priceINR: 560, otherINR: 620, globalINR: 670, img: "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=600&q=80" },
+            { id: 19, name: "Assam Hybrid Tea", category: "Coffee & Tea", grade: "Fresh Leaf • Premium Export", priceINR: 310, otherINR: 350, globalINR: 380, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-dF80LGQE98V4PLN1CWjhCd-U_tEypkQqT8VxfA8c3g&s" },
+            // Fresh Fruits
+            { id: 20, name: "Cavendish Export Bananas", category: "Fruits", grade: "Grade A • Green/Yellow Export", priceINR: 42, otherINR: 48, globalINR: 54, img: "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=600&q=80" }
+        ];
+
+        // --- 2. State ---
+        let currency = 'INR'; // 'INR' or 'USD'
+        const usdRate = 84;
+        let selectedCategory = 'All';
+        let compareIds = [1, 6, 9]; // Pre-populate with 1 Rice, 1 Wheat, 1 Vegetable
+        let authMode = 'login';
+        let currentUser = null;
+        let isAdminLoggedIn = false;
+        let inquiries = [];
+
+        function formatPrice(inrValue) {
+            if (currency === 'INR') {
+                return '₹' + inrValue.toFixed(0);
+            }
+            return '$' + (inrValue / usdRate).toFixed(2);
+        }
+
+        function toggleCurrency() {
+            currency = currency === 'INR' ? 'USD' : 'INR';
+            document.getElementById('currency-label').textContent = currency === 'INR' ? 'INR (₹)' : 'USD ($)';
+            renderProducts();
+            renderCompareTable();
+            showToast(`Prices switched to ${currency}`);
+        }
+
+        // --- 4. Render Product Catalog ---
+        function setCategory(cat) {
+            selectedCategory = cat;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                const isActive = btn.dataset.cat === cat;
+                btn.className = isActive
+                    ? 'cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-brand-600 text-white shadow-sm transition shrink-0'
+                    : 'cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition shrink-0';
+            });
+            renderProducts();
+        }
+
+        function renderProducts() {
+            const grid = document.getElementById('product-grid');
+            if (!grid) return;
+            const query = (document.getElementById('search-input')?.value || '').toLowerCase().trim();
+
+            const filtered = products.filter(p => {
+                const matchCat = selectedCategory === 'All' || p.category === selectedCategory;
+                const matchQuery = p.name.toLowerCase().includes(query) || p.category.toLowerCase().includes(query) || p.grade.toLowerCase().includes(query);
+                return matchCat && matchQuery;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-full py-10 text-center text-slate-500 text-sm">No products match your search.</div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(p => {
+                const inCompare = compareIds.includes(p.id);
+                const savingsPct = Math.round(((p.globalINR - p.priceINR) / p.globalINR) * 100);
+                return `
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all overflow-hidden flex flex-col">
+                    <div class="relative h-40 overflow-hidden bg-slate-100">
+                        <img
+                            src="${p.img}"
+                            alt="${p.name}"
+                            onerror="this.src='https://placehold.co/600x400/ecfdf5/059669?text=${encodeURIComponent(p.name)}'"
+                            class="w-full h-full object-cover"
+                        >
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-white/90 text-slate-800 text-[10px] font-bold shadow-sm">${p.category}</span>
+                        <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-brand-600 text-white text-[10px] font-bold shadow-sm">-${savingsPct}% vs Global</span>
+                    </div>
+                    <div class="p-4 flex flex-col flex-1">
+                        <h3 class="font-bold text-slate-900 text-sm">${p.name}</h3>
+                        <p class="text-[11px] text-slate-500 mt-0.5">${p.grade}</p>
+                        <div class="mt-3 pt-3 border-t border-slate-100 flex items-baseline justify-between">
+                            <div>
+                                <span class="text-lg font-extrabold text-brand-700">${formatPrice(p.priceINR)}</span>
+                                <span class="text-[11px] text-slate-500">/kg</span>
+                            </div>
+                            <span class="text-[11px] text-slate-400 line-through">${formatPrice(p.globalINR)}</span>
+                        </div>
+                        <button
+                            onclick="toggleCompare(${p.id})"
+                            class="mt-3 w-full py-2 rounded-xl text-xs font-bold transition ${inCompare ? 'bg-slate-900 text-white hover:bg-slate-800' : 'bg-brand-50 text-brand-700 hover:bg-brand-100 border border-brand-200'}"
+                        >
+                            ${inCompare ? '✓ Added to Compare' : '+ Compare Price'}
+                        </button>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        // --- 5. Compare Table Logic ---
+        function toggleCompare(id) {
+            if (compareIds.includes(id)) {
+                compareIds = compareIds.filter(item => item !== id);
+                showToast('Removed from comparison');
+            } else {
+                compareIds.push(id);
+                showToast('Added to price comparison');
+            }
+            renderProducts();
+            renderCompareTable();
+        }
+
+        function clearCompare() {
+            compareIds = [];
+            renderProducts();
+            renderCompareTable();
+            showToast('Comparison table cleared');
+        }
+
+        function renderCompareTable() {
+            const tbody = document.getElementById('compare-tbody');
+            const empty = document.getElementById('compare-empty');
+            const badge = document.getElementById('compare-count-badge');
+            if (!tbody || !empty) return;
+
+            if (badge) {
+                badge.textContent = compareIds.length;
+                badge.classList.toggle('hidden', compareIds.length === 0);
+            }
+
+            if (compareIds.length === 0) {
+                tbody.innerHTML = '';
+                empty.classList.remove('hidden');
+                return;
+            }
+
+            empty.classList.add('hidden');
+            tbody.innerHTML = compareIds.map(id => {
+                const p = products.find(x => x.id === id);
+                if (!p) return '';
+                const savings = p.globalINR - p.priceINR;
+                return `
+                <tr class="hover:bg-slate-50 transition">
+                    <td class="py-3.5 px-4 font-bold text-slate-900">${p.name}</td>
+                    <td class="py-3.5 px-4"><span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[11px] font-semibold">${p.category}</span></td>
+                    <td class="py-3.5 px-4 font-extrabold text-brand-700">${formatPrice(p.priceINR)}</td>
+                    <td class="py-3.5 px-4 text-slate-600">${formatPrice(p.otherINR)}</td>
+                    <td class="py-3.5 px-4 text-slate-600">${formatPrice(p.globalINR)}</td>
+                    <td class="py-3.5 px-4"><span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">Save ${formatPrice(savings)}/kg</span></td>
+                    <td class="py-3.5 px-4 text-right">
+                        <button onclick="toggleCompare(${p.id})" class="text-xs font-semibold text-rose-600 hover:underline">Remove</button>
+                    </td>
+                </tr>
+                `;
+            }).join('');
+        }
+
+        // --- 6. Auth Modal (Single-Page Unified Login & Gmail Sign Up) ---
+        function openAuthModal(mode = 'login') {
+            applyAuthMode(mode);
+            const modal = document.getElementById('auth-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeAuthModal() {
+            const modal = document.getElementById('auth-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.getElementById('auth-error').classList.add('hidden');
+        }
+
+        function toggleAuthMode() {
+            applyAuthMode(authMode === 'login' ? 'signup' : 'login');
+        }
+
+        function applyAuthMode(mode) {
+            authMode = mode;
+            const title = document.getElementById('auth-modal-title');
+            const label = document.getElementById('auth-email-label');
+            const btn = document.getElementById('auth-submit-btn');
+            const toggleText = document.getElementById('auth-toggle-text');
+            const err = document.getElementById('auth-error');
+            err.classList.add('hidden');
+
+            if (mode === 'login') {
+                title.textContent = 'Log In to VEY RANTA GLOBAL';
+                label.textContent = 'Email Address';
+                btn.textContent = 'Log In';
+                toggleText.innerHTML = `New to VEY RANTA GLOBAL? <button type="button" onclick="toggleAuthMode()" class="text-sky-500 hover:text-sky-600 font-bold underline underline-offset-2 ml-1">Sign Up with Gmail</button>`;
+            } else {
+                title.textContent = 'Create Account with Gmail';
+                label.textContent = 'Gmail Address (@gmail.com)';
+                btn.textContent = 'Sign Up with Gmail';
+                toggleText.innerHTML = `Already have an account? <button type="button" onclick="toggleAuthMode()" class="text-sky-500 hover:text-sky-600 font-bold underline underline-offset-2 ml-1">Log In</button>`;
+            }
+        }
+
+        function handleAuthSubmit(e) {
+            e.preventDefault();
+            const email = document.getElementById('auth-email').value.trim();
+            const pass = document.getElementById('auth-password').value;
+            const err = document.getElementById('auth-error');
+
+            // Automatically detect Admin credentials on the single login page
+            if (authMode === 'login' && (email.toLowerCase() === 'admin@veyrantaglobal.com' || email.toLowerCase() === 'admin@ddpexportsimports.com') && pass === 'admin123') {
+                isAdminLoggedIn = true;
+                currentUser = { email, role: 'admin' };
+                document.getElementById('auth-area').innerHTML = `
+                    <button onclick="logout()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 text-xs font-semibold border border-amber-200">
+                        <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                        <span>Admin | Out</span>
+                    </button>
+                `;
+                closeAuthModal();
+                openAdminPortal();
+                showToast('Logged in as Admin');
+                return;
+            }
+
+            if (authMode === 'signup' && !email.toLowerCase().endsWith('@gmail.com')) {
+                err.textContent = 'Please enter a valid @gmail.com address to sign up.';
+                err.classList.remove('hidden');
+                return;
+            }
+            if (pass.length < 6) {
+                err.textContent = 'Password must be at least 6 characters.';
+                err.classList.remove('hidden');
+                return;
+            }
+
+            isAdminLoggedIn = false;
+            currentUser = { email, role: 'user' };
+            const authArea = document.getElementById('auth-area');
+            authArea.innerHTML = `
+                <button onclick="logout()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold border border-slate-200">
+                    <span class="w-2 h-2 rounded-full bg-brand-600"></span>
+                    <span class="max-w-[110px] truncate">${email}</span>
+                    <span class="text-slate-400">| Out</span>
+                </button>
+            `;
+            closeAuthModal();
+            showToast(authMode === 'signup' ? 'Account created with Gmail!' : 'Welcome back to VEY RANTA GLOBAL!');
+        }
+
+        function logout() {
+            currentUser = null;
+            isAdminLoggedIn = false;
+            document.getElementById('auth-area').innerHTML = `
+                <button onclick="openAuthModal('login')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition">
+                    <i data-lucide="user" class="w-4 h-4"></i>
+                    <span>Log In / Sign Up</span>
+                </button>
+            `;
+            if (typeof lucide !== 'undefined' && lucide.createIcons) lucide.createIcons();
+            showToast('Logged out successfully');
+        }
+
+        // --- 7. Contact Form, Admin Portal & Toast ---
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('contact-name').value.trim();
+            const email = document.getElementById('contact-email').value.trim();
+            const message = document.getElementById('contact-message').value.trim();
+            inquiries.unshift({
+                id: Date.now(),
+                name,
+                email,
+                message,
+                time: new Date().toLocaleString()
+            });
+            e.target.reset();
+            renderAdminInquiries();
+            showToast('Inquiry sent! Saved to Admin Portal.');
+        }
+
+        function openAdminPortal() {
+            if (!isAdminLoggedIn) {
+                openAuthModal('login');
+                showToast('Please log in with Admin credentials.');
+                return;
+            }
+            renderAdminInquiries();
+            const modal = document.getElementById('admin-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            if (typeof lucide !== 'undefined' && lucide.createIcons) lucide.createIcons();
+        }
+
+        function closeAdminModal() {
+            const modal = document.getElementById('admin-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function renderAdminInquiries() {
+            const tbody = document.getElementById('admin-inquiries-tbody');
+            const empty = document.getElementById('admin-inquiries-empty');
+            const count = document.getElementById('admin-inquiry-count');
+            if (!tbody || !empty || !count) return;
+            count.textContent = `${inquiries.length} ${inquiries.length === 1 ? 'Inquiry' : 'Inquiries'}`;
+            if (inquiries.length === 0) {
+                tbody.innerHTML = '';
+                empty.classList.remove('hidden');
+                return;
+            }
+            empty.classList.add('hidden');
+            tbody.innerHTML = inquiries.map(item => `
+                <tr class="hover:bg-slate-50 transition">
+                    <td class="py-3 px-4 text-xs text-slate-500 whitespace-nowrap">${item.time}</td>
+                    <td class="py-3 px-4 font-semibold text-slate-900 whitespace-nowrap">${item.name}</td>
+                    <td class="py-3 px-4 text-brand-700 whitespace-nowrap">${item.email}</td>
+                    <td class="py-3 px-4 text-slate-600 max-w-xs">${item.message}</td>
+                    <td class="py-3 px-4 text-right">
+                        <button onclick="deleteInquiry(${item.id})" class="text-xs font-semibold text-rose-600 hover:underline">Delete</button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function deleteInquiry(id) {
+            inquiries = inquiries.filter(x => x.id !== id);
+            renderAdminInquiries();
+            showToast('Inquiry deleted');
+        }
+
+        function clearAllInquiries() {
+            inquiries = [];
+            renderAdminInquiries();
+            showToast('All inquiries cleared');
+        }
+
+        function showToast(message) {
+            const container = document.getElementById('toast-container');
+            if (!container) return;
+            const toast = document.createElement('div');
+            toast.className = 'toast-enter bg-ocean-900 text-white text-xs font-semibold px-4 py-3 rounded-xl shadow-xl border border-slate-700';
+            toast.textContent = message;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.remove();
+            }, 3000);
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu) menu.classList.toggle('hidden');
+        }
+
+        // --- 8. Safe Scroll Reveal & Initialize ---
+        function initScrollAnimations() {
+            const revealElements = document.querySelectorAll('.reveal');
+            if (!('IntersectionObserver' in window)) return;
+            revealElements.forEach(el => el.classList.add('animate-ready'));
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        entry.target.classList.remove('animate-ready');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.05 });
+            revealElements.forEach(el => observer.observe(el));
+            setTimeout(() => {
+                revealElements.forEach(el => {
+                    el.classList.add('visible');
+                    el.classList.remove('animate-ready');
+                });
+            }, 1200);
+        }
+
+        window.onload = function() {
+            try {
+                renderProducts();
+                renderCompareTable();
+                if (typeof lucide !== 'undefined' && lucide.createIcons) lucide.createIcons();
+                initScrollAnimations();
+            } catch (err) {
+                console.error('Init error:', err);
+            }
+        };
+    </script>
+</body>
+</html>
